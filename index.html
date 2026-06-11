@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sample Company</title>
+
+<link rel="stylesheet" href="css/style.css">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+<header class="header">
+  <a href="#"><img src="img/logo.png" alt="Sample Service" /></a>
+  <nav>
+    <a href="#service">サービス</a>
+    <a href="#works">実績</a>
+    <a href="#contact">お問い合わせ</a>
+  </nav>
+</header>
+
+<!-- ファーストビュー -->
+<section class="fv">
+  <div class="fv-inner">
+    <h1>Web制作会社<br />あなたのビジネスを支援</h1>
+  </div>
+</section>
+
+<!-- サービス -->
+<section id="service" class="service fade">
+  <h2>サービス</h2>
+  <ul>
+
+    <li 
+      data-title="Web制作"
+      data-text="コーポレートサイトやLP制作を行います。SEO対策も可能です。"
+      data-img="img/service1.png"
+    >
+      <img src="img/service1.png" alt="Web制作">
+      <h3>Web制作</h3>
+      <p>サイト制作を行います</p>
+    </li>
+
+    <li 
+      data-title="Wordpress"
+      data-text="更新しやすいCMSサイトを構築します。テーマカスタマイズも対応可能です。"
+      data-img="img/service2.png"
+    >
+      <img src="img/service2.png" alt="Wordpress">
+      <h3>Wordpress</h3>
+      <p>CMS構築を行います</p>
+    </li>
+
+    <li 
+      data-title="運用"
+      data-text="公開後の改善・分析・保守まで一貫してサポートします。"
+      data-img="img/service3.png"
+    >
+      <img src="img/service3.png" alt="運用">
+      <h3>運用</h3>
+      <p>改善・保守を行います</p>
+    </li>
+
+  </ul>
+</section>
+
+<!-- 実績 -->
+<section id="works" class="works fade">
+  <h2>実績</h2>
+
+  <div class="tab">
+    <button data-tab="all">すべて</button>
+    <button data-tab="web">Web</button>
+    <button data-tab="wp">WP</button>
+  </div>
+
+  <ul>
+    <li data-category="web">
+      <img src="https://via.placeholder.com/120x80" alt="">
+      <p>案件A（Web）</p>
+    </li>
+
+    <li data-category="wp">
+      <img src="https://via.placeholder.com/120x80" alt="">
+      <p>案件B（WP）</p>
+    </li>
+
+    <li data-category="web">
+      <img src="https://via.placeholder.com/120x80" alt="">
+      <p>案件C（Web）</p>
+    </li>
+  </ul>
+</section>
+
+<!-- お問い合わせ -->
+<section id="contact" class="contact fade">
+  <h2>お問い合わせ</h2>
+
+  <form>
+    <input type="text" id="name" placeholder="名前">
+    <br><br>
+    <input type="email" id="email" placeholder="メール">
+    <br><br>
+    <button type="submit">送信</button>
+  </form>
+</section>
+
+<!-- モーダル -->
+<div class="modal">
+  <div class="modal-content">
+    <img class="modal-img" src="" alt="">
+    <h3 class="modal-title"></h3>
+    <p class="modal-text"></p>
+    <button class="close">閉じる</button>
+  </div>
+</div>
+
+<!-- TOPボタン -->
+<button class="top-btn">TOP</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
